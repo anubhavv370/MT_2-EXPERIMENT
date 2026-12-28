@@ -3,9 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>ShopSmart - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <header class="site-header">
+        <div class="brand-row">
+            <a href="#" class="brand">ShopSmart</a>
+            <p class="tagline">A responsive online shopping navigation layout.</p>
+        </div>
+
+        <div class="utility-bar">
+            <a href="#" class="small-brand">🛍 ShopSmart</a>
+
+            <form class="search-box" action="#" method="get">
+                <input type="search" name="search" placeholder="Search products..." aria-label="Search products">
+                <button type="submit" aria-label="Search">⌕</button>
+            </form>
+
+            <a href="#" class="cart">♧ Cart <span class="cart-count">0</span></a>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-button" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Shop Smart<br>Live Better</h1>
+                <p>Discover products for everyday life</p>
+                <a href="#" class="shop-button">Shop Now</a>
+            </div>
+
+            <div class="shopping-bags" aria-label="Illustration of shopping bags">
+                <div class="bag bag-one"><span></span></div>
+                <div class="bag bag-two"><span></span></div>
+                <div class="bag bag-three"><span></span></div>
+            </div>
+        </section>
+    </main>
+
 </body>
 </html>
