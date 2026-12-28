@@ -265,9 +265,8 @@ body {
     .main-nav a {
         padding: 10px 16px;
         border-top: 1px solid rgba(255, 255, 255, 0.15);
-    }
-
-    /* Show menu when the checkbox is selected */
+    } 
+    
     .menu-toggle:checked ~ .main-nav {
         display: block;
     }
